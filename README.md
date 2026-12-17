@@ -1,0 +1,48 @@
+# Common Ground Product Lab
+
+An independent, nonpartisan practice lab for designing and measuring constructive dialogue across differences. It explores what a product team could build and test. It does not describe how any organization runs its programs.
+
+## Start here
+
+1. Install [uv](https://docs.astral.sh/uv/getting-started/installation/) and GNU Make.
+2. Run `make setup` from the repository root. This installs the locked Python environment; it does not fetch survey data.
+3. Read [the project map](docs/start-here.md) and [the learning log](LEARNING_LOG.md). This first release sets up the lab. The first analysis and dashboard are planned, not published results.
+
+## Questions this lab asks
+
+| Program | Product question | Planned method |
+|---|---|---|
+| Workshops | Which early conversational behaviors are worth teaching and testing? | Compare simple cues such as questions and acknowledging another view with a clearly defined outcome. |
+| Conversations | Can a group have a useful mix of viewpoints without making it harder to participate? | Compare random, stratified and constraint-based assignment in simulations. |
+| Experiences | Where do reported opinions overlap, and where do people misjudge the other side? | Compare weighted survey distributions and a published study's reported vs. perceived attitudes. |
+
+## Architecture
+
+```mermaid
+flowchart LR
+    A[Approved public source] --> B[Validate release and schema]
+    B --> C[Select and aggregate]
+    C --> D[Disclosure-safe reports and visuals]
+    D --> E[Dashboard and product questions]
+```
+
+The diagram shows the planned flow. `src/dialogue_lab/` holds analysis code; `data/` documents inputs and houses publishable aggregates; `reports/` holds charts and findings; `app/` will hold the dashboard; `tests/` checks calculations and data rules; `docs/` holds methods and product decisions.
+
+## Data, methods and findings
+
+[Source register](data/sources.md) records availability and reuse restrictions. [Ethics and neutrality](docs/ethics.md) defines what stays out of the lab. We will retain question wording, survey timing, weights, response categories and uncertainty where supported. Similar opinion shares do not imply shared reasons. A pattern in online comments cannot establish what a workshop changes. There are no findings or charts to report in the scaffold.
+
+## Roadmap
+
+1. Set up the repository, source rules and learning log.
+2. Publish one verified issue-overlap analysis from the Cooperative Election Study.
+3. Add CI, an accessible dashboard and a daily data check that only commits meaningful changes.
+4. Publish a ranked daily-task backlog; expand to perception gaps, workshop cues, simulated matching, metrics and research artifacts.
+
+## Contribute
+
+Start with a single product question. Cite new sources, write a test for a changed calculation, and update the method and learning notes. Do not submit raw survey or conversation records, identifiable text, volunteer or participant information, or claims about any organization. See [the first design decision](docs/adr/0001-aggregate-only.md).
+
+## What I learned
+
+A useful product metric starts with a decision and a definition. The first decision here is to publish only what a reader can safely interpret. The [learning log](LEARNING_LOG.md) tracks how each phase changes that understanding.
