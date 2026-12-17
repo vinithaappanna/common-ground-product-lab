@@ -37,7 +37,7 @@ The diagram shows the planned flow. `src/dialogue_lab/` holds analysis code; `da
 1. Set up the repository, source rules and learning log.
 2. Publish one verified issue-overlap analysis from the Cooperative Election Study.
 3. Use CI, the accessible dashboard and a daily data check that only commits meaningful changes.
-4. Publish a ranked daily-task backlog; expand to perception gaps, workshop cues, simulated matching, metrics and research artifacts.
+4. Work through the [66-task practice backlog](docs/backlog.md) to add perception gaps, workshop cues and simulated matching. Start with the proposed [metrics](docs/metrics.md), [experiment brief](docs/experiment-template.md) and [research worksheets](docs/research-templates.md).
 
 ## Contribute
 

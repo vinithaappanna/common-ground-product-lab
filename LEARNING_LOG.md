@@ -17,3 +17,9 @@
 - **Built or learned:** Put the same reviewed aggregate behind a report and a filterable Streamlit chart. Set up validation on every refresh and test that an unchanged run makes no commit.
 - **Product takeaway:** Interactivity should reveal detail without hiding context. Automation should reduce maintenance, not create an activity signal.
 - **How I'd apply this at work:** Keep a reliable last-known-good view, explain a validation stop, and choose when a changed source deserves human review.
+
+## 2026-12-17 · Plan the next practice rounds
+
+- **Built or learned:** Turned the roadmap into small tasks with a concrete check, proposed a metric framework, and drafted ways to test product decisions without assuming the answer.
+- **Product takeaway:** Rank work by what it helps us learn, not by how visible the feature looks. A source with open questions can remain on hold without stopping everything.
+- **How I'd apply this at work:** Ask the team to name the first decision, define what success means, and put the shortest useful test ahead of the larger feature.
