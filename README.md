@@ -6,7 +6,7 @@ An independent, nonpartisan practice lab for designing and measuring constructiv
 
 1. Install [uv](https://docs.astral.sh/uv/getting-started/installation/) and GNU Make.
 2. Run `make setup` from the repository root. This installs the locked Python environment; it does not fetch survey data.
-3. Read [the project map](docs/start-here.md) and [the learning log](LEARNING_LOG.md). Start with the [first CES analysis](reports/ces-overlap.md). To recreate the chart, run `make refresh` with `curl` installed. The dashboard is next.
+3. Read [the project map](docs/start-here.md) and [the learning log](LEARNING_LOG.md). Start with the [first CES analysis](reports/ces-overlap.md). To recreate the chart, run `make refresh` with `curl` installed. Run `make dashboard` to explore the published aggregate in Streamlit. Nothing in the dashboard contacts survey participants or loads record-level data.
 
 ## Questions this lab asks
 
@@ -26,7 +26,7 @@ flowchart LR
     D --> E[Dashboard and product questions]
 ```
 
-The diagram shows the planned flow. `src/dialogue_lab/` holds analysis code; `data/` documents inputs and houses publishable aggregates; `reports/` holds charts and findings; `app/` will hold the dashboard; `tests/` checks calculations and data rules; `docs/` holds methods and product decisions.
+The diagram shows the planned flow. `src/dialogue_lab/` holds analysis code; `data/` documents inputs and houses publishable aggregates; `reports/` holds charts and findings; `app/` holds the dashboard; `tests/` checks calculations and data rules; `docs/` holds methods and product decisions.
 
 ## Data, methods and findings
 
@@ -36,7 +36,7 @@ The diagram shows the planned flow. `src/dialogue_lab/` holds analysis code; `da
 
 1. Set up the repository, source rules and learning log.
 2. Publish one verified issue-overlap analysis from the Cooperative Election Study.
-3. Add CI, an accessible dashboard and a daily data check that only commits meaningful changes.
+3. Use CI, the accessible dashboard and a daily data check that only commits meaningful changes.
 4. Publish a ranked daily-task backlog; expand to perception gaps, workshop cues, simulated matching, metrics and research artifacts.
 
 ## Contribute
@@ -46,3 +46,7 @@ Start with a single product question. Cite new sources, write a test for a chang
 ## What I learned
 
 A useful product metric starts with a decision and a definition. The first decision here is to publish only what a reader can safely interpret. The [learning log](LEARNING_LOG.md) tracks how each phase changes that understanding.
+
+## Daily refresh
+
+The [daily workflow](.github/workflows/refresh.yml) checks the approved pinned public file at 13:23 UTC. It does not switch to a new version automatically. Source mismatches fail validation and preserve the published snapshot. Identical outputs leave the Git history and [data changelog](reports/data-changelog.md) alone. To propose another release, review its license, data schema and question wording first.

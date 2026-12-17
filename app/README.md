@@ -1,3 +1,3 @@
 # Dashboard
 
-Reserved for the accessible Streamlit experience. The first release will read the same aggregate artifact as the analysis report, rather than recalculate estimates on the fly.
+From the repository root, run `make dashboard`. The Streamlit app displays the reviewed aggregate with a group filter, a response selector and an accessible table. The table keeps both answers visible even when the chart shows one. No credentials or raw survey records are required.
