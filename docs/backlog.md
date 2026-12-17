@@ -2,6 +2,8 @@
 
 Ordered as a learning path, not a promise to ship every idea. Start at the top of each unblocked topic. Pick one task at a time (roughly 30 minutes to three hours), do its check, then write one dated line in the learning log. In the lab, use existing aggregates, explicitly labeled scenario assumptions, or test-only fixtures. Never add mock findings to reports or use personal data.
 
+Perception-gaps progress: the [Study 1 evidence note](../reports/perception-gaps.md) covers 19–21. Next, test that the comparison rejects mismatched scales (22) before adding reusable error calculations.
+
 | ID | Task | Done when |
 |---:|---|---|
 | 01 | Rebuild the CES example on a fresh checkout | Follow only README instructions and fix one point where a beginner gets stuck. |

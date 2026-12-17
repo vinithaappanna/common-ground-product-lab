@@ -30,7 +30,7 @@ The diagram shows the planned flow. `src/dialogue_lab/` holds analysis code; `da
 
 ## Data, methods and findings
 
-[Source register](data/sources.md) records availability and reuse restrictions. [Ethics and neutrality](docs/ethics.md) defines what stays out of the lab. We will retain question wording, survey timing, weights, response categories and uncertainty where supported. Similar opinion shares do not imply shared reasons. A pattern in online comments cannot establish what a workshop changes. The first chart shows that support for requiring criminal background checks on all gun sales was the more common answer in all five self-reported party categories in the 2024 pre-election survey. It measures one historical item, not current opinion or a shared rationale. [Chart, accessible table and methods](reports/ces-overlap.md).
+[Source register](data/sources.md) records availability and reuse restrictions. [Ethics and neutrality](docs/ethics.md) defines what stays out of the lab. We will retain question wording, survey timing, weights, response categories and uncertainty where supported. Similar opinion shares do not imply shared reasons. A pattern in online comments cannot establish what a workshop changes. The first chart shows that support for requiring criminal background checks on all gun sales was the more common answer in all five self-reported party categories in the 2024 pre-election survey. It measures one historical item, not current opinion or a shared rationale. [Chart, accessible table and methods](reports/ces-overlap.md). The [first perception-gaps analysis](reports/perception-gaps.md) uses published aggregates to show why guessing a party's average position and guessing the spread of its views are different tasks.
 
 ## Roadmap
 

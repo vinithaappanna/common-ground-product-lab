@@ -5,7 +5,7 @@ Checked 2026-12-17 against the linked publishers. A catalog listing is not proof
 | Source | Role and reuse status |
 |---|---|
 | [Cooperative Election Study 2024 Common Content](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FX11EP6) | First overlap study. Public file listing, CC0 1.0. Cite the exact version. No respondent records in the repository. |
-| [Dias, Lelkes & Pearl replication data](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FRX37FT) | Perception gaps. Public V3 study materials, CC0 1.0. Prefer published aggregate tables and keep sample and scale context. |
+| [Dias, Lelkes & Pearl replication data](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FRX37FT) | Perception gaps. Public V3 study materials, CC0 1.0. The [first perception-gaps analysis](../reports/perception-gaps.md) uses only the public Study 1 means and SDs tables, with source file IDs, sample and scale documented. No respondent files used. |
 | [Census ACS 2024 table-based summary](https://www.census.gov/programs-surveys/acs/data/summary-file.2024.html) | Public 2020–2024 five-year aggregate tables. Cite vintage, source and margins of error. No microdata. |
 | [ANES 2024 Time Series](https://electionstudies.org/data-center/2024-time-series-study/) | Later sensitivity check. [Terms](https://electionstudies.org/ufaqs/can-i-disseminate-datasets-that-i-have-created-using-anes-data/) allow public-release derivatives with a source link. No restricted data. |
 | [General Social Survey](https://gss.norc.org/get-the-data/stata.html) | Historical sensitivity check. [NORC asks for responsible, cited use](https://gss.norc.org/terms-and-conditions.html); raw redistribution not cleared. |

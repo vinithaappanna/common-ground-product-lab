@@ -23,3 +23,9 @@
 - **Built or learned:** Turned the roadmap into small tasks with a concrete check, proposed a metric framework, and drafted ways to test product decisions without assuming the answer.
 - **Product takeaway:** Rank work by what it helps us learn, not by how visible the feature looks. A source with open questions can remain on hold without stopping everything.
 - **How I'd apply this at work:** Ask the team to name the first decision, define what success means, and put the shortest useful test ahead of the larger feature.
+
+## 2026-12-17 · Compare the center and the spread
+
+- **Built or learned:** Matched the source's public means and spread tables for one historical question and both cross-party guessing directions, without reading respondent records.
+- **Product takeaway:** A guess about a group's average can be close even when the guess makes the group look more uniform than the survey answers show.
+- **How I'd apply this at work:** Test whether showing the spread helps readers describe a group without treating its average as a description of every member.

@@ -1,3 +1,7 @@
 # Reports
 
-Only disclosure-safe aggregates, accessible charts, and notes about what changed will appear here. No results have been published yet.
+- [CES issue overlap](ces-overlap.md): weighted support and opposition for one 2024 survey question across five party categories.
+- [Perception gaps](perception-gaps.md): one historical, two-direction comparison of perceived and self-reported average positions and spread.
+- [Data changelog](data-changelog.md): updates to the published refresh output.
+
+Only disclosure-safe aggregates, accessible charts, and notes about what changed are published here.
