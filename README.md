@@ -6,7 +6,7 @@ An independent, nonpartisan practice lab for designing and measuring constructiv
 
 1. Install [uv](https://docs.astral.sh/uv/getting-started/installation/) and GNU Make.
 2. Run `make setup` from the repository root. This installs the locked Python environment; it does not fetch survey data.
-3. Read [the project map](docs/start-here.md) and [the learning log](LEARNING_LOG.md). This first release sets up the lab. The first analysis and dashboard are planned, not published results.
+3. Read [the project map](docs/start-here.md) and [the learning log](LEARNING_LOG.md). Start with the [first CES analysis](reports/ces-overlap.md). To recreate the chart, run `make refresh` with `curl` installed. The dashboard is next.
 
 ## Questions this lab asks
 
@@ -30,7 +30,7 @@ The diagram shows the planned flow. `src/dialogue_lab/` holds analysis code; `da
 
 ## Data, methods and findings
 
-[Source register](data/sources.md) records availability and reuse restrictions. [Ethics and neutrality](docs/ethics.md) defines what stays out of the lab. We will retain question wording, survey timing, weights, response categories and uncertainty where supported. Similar opinion shares do not imply shared reasons. A pattern in online comments cannot establish what a workshop changes. There are no findings or charts to report in the scaffold.
+[Source register](data/sources.md) records availability and reuse restrictions. [Ethics and neutrality](docs/ethics.md) defines what stays out of the lab. We will retain question wording, survey timing, weights, response categories and uncertainty where supported. Similar opinion shares do not imply shared reasons. A pattern in online comments cannot establish what a workshop changes. The first chart shows that support for requiring criminal background checks on all gun sales was the more common answer in all five self-reported party categories in the 2024 pre-election survey. It measures one historical item, not current opinion or a shared rationale. [Chart, accessible table and methods](reports/ces-overlap.md).
 
 ## Roadmap
 

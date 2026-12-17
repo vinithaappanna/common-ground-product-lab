@@ -5,3 +5,9 @@
 - **Built or learned:** Set up the repo map, data-source rules, and the boundary between a product question and an empirical claim.
 - **Product takeaway:** Define what evidence would change a decision before picking a chart.
 - **How I'd apply this at work:** Ask which decision a research request is meant to inform, then choose the minimum safe data needed to answer it.
+
+## 2026-12-17 · One question, five distributions
+
+- **Built or learned:** Compared weighted support and opposition for a single CES item, with full wording, approximate intervals and minimum cell size rules.
+- **Product takeaway:** Similar answers leave room for very different reasons and tradeoffs. A chart can identify a starting point for dialogue, not a predetermined conclusion.
+- **How I'd apply this at work:** Use documented overlap to open a session with an exploratory question, then ask what people mean rather than assuming they agree.

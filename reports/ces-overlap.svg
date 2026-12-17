@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 520" role="img" aria-labelledby="title description">
+<title id="title">Views on requiring criminal background checks on all gun sales</title>
+<desc id="description">Two-option weighted shares by self-reported party. Exact numbers and uncertainty are in the accompanying table.</desc>
+<rect width="860" height="520" rx="18" fill="#fbfcfd"/>
+<g font-family="system-ui,Arial,sans-serif" fill="#142b38">
+<text x="38" y="56" font-size="27" font-weight="700">Background checks on all gun sales</text>
+<text x="38" y="87" font-size="16">Support and opposition by self-reported party</text>
+<text x="38" y="112" font-size="14" fill="#466070">2024 Cooperative Election Study · pre-election wave</text>
+<rect x="38" y="136" width="14" height="14" rx="2" fill="#17635d"/>
+<text x="59" y="148" font-size="14">Support</text>
+<rect x="144" y="136" width="14" height="14" rx="2" fill="#ebc782"/>
+<text x="165" y="148" font-size="14">Oppose</text>
+<text x="783" y="149" text-anchor="end" font-size="13" fill="#466070">Support / Oppose</text>
+<line x1="174" x2="174" y1="181" y2="425" stroke="#cbd9df"/>
+<text x="174" y="448" text-anchor="middle" font-size="13" fill="#466070">0%</text>
+<line x1="294" x2="294" y1="181" y2="425" stroke="#cbd9df"/>
+<text x="294" y="448" text-anchor="middle" font-size="13" fill="#466070">25%</text>
+<line x1="414" x2="414" y1="181" y2="425" stroke="#cbd9df"/>
+<text x="414" y="448" text-anchor="middle" font-size="13" fill="#466070">50%</text>
+<line x1="534" x2="534" y1="181" y2="425" stroke="#cbd9df"/>
+<text x="534" y="448" text-anchor="middle" font-size="13" fill="#466070">75%</text>
+<line x1="654" x2="654" y1="181" y2="425" stroke="#cbd9df"/>
+<text x="654" y="448" text-anchor="middle" font-size="13" fill="#466070">100%</text>
+<text x="38" y="209" font-size="15">Democrat</text>
+<rect x="174" y="190" width="480" height="26" fill="#ebc782"/>
+<rect x="174" y="190" width="468.96" height="26" fill="#17635d"/>
+<text x="783" y="208" text-anchor="end" font-size="15" font-weight="600">97.7% / 2.3%</text>
+<text x="38" y="255" font-size="15">Republican</text>
+<rect x="174" y="236" width="480" height="26" fill="#ebc782"/>
+<rect x="174" y="236" width="429.12" height="26" fill="#17635d"/>
+<text x="783" y="254" text-anchor="end" font-size="15" font-weight="600">89.4% / 10.6%</text>
+<text x="38" y="301" font-size="15">Independent</text>
+<rect x="174" y="282" width="480" height="26" fill="#ebc782"/>
+<rect x="174" y="282" width="434.88" height="26" fill="#17635d"/>
+<text x="783" y="300" text-anchor="end" font-size="15" font-weight="600">90.6% / 9.4%</text>
+<text x="38" y="347" font-size="15">Other</text>
+<rect x="174" y="328" width="480" height="26" fill="#ebc782"/>
+<rect x="174" y="328" width="404.16" height="26" fill="#17635d"/>
+<text x="783" y="346" text-anchor="end" font-size="15" font-weight="600">84.2% / 15.8%</text>
+<text x="38" y="393" font-size="15">Not sure</text>
+<rect x="174" y="374" width="480" height="26" fill="#ebc782"/>
+<rect x="174" y="374" width="429.12" height="26" fill="#17635d"/>
+<text x="783" y="392" text-anchor="end" font-size="15" font-weight="600">89.4% / 10.6%</text>
+<text x="38" y="486" font-size="13" fill="#466070">Weighted shares among respondents who answered; see table for bases and approximate intervals.</text>
+</g></svg>

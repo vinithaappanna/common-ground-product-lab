@@ -1,0 +1,67 @@
+{
+  "source": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FX11EP6&version=9.0",
+  "release": "9.0",
+  "source_file_id": 12050325,
+  "field": "CC24_321c",
+  "weight": "commonweight",
+  "wave": "2024 pre-election",
+  "question_stem": "On the issue of gun regulation, do you support or oppose a proposal that would do the following?",
+  "question": "Require criminal background checks on all gun sales",
+  "parties": [
+    {
+      "party": "Democrat",
+      "status": "published",
+      "unweighted_base": 22981,
+      "support_pct": 97.7,
+      "oppose_pct": 2.3,
+      "support_approx_95_low": 97.3,
+      "support_approx_95_high": 98.0,
+      "oppose_approx_95_low": 2.0,
+      "oppose_approx_95_high": 2.7
+    },
+    {
+      "party": "Republican",
+      "status": "published",
+      "unweighted_base": 15911,
+      "support_pct": 89.4,
+      "oppose_pct": 10.6,
+      "support_approx_95_low": 88.6,
+      "support_approx_95_high": 90.2,
+      "oppose_approx_95_low": 9.8,
+      "oppose_approx_95_high": 11.4
+    },
+    {
+      "party": "Independent",
+      "status": "published",
+      "unweighted_base": 16292,
+      "support_pct": 90.6,
+      "oppose_pct": 9.4,
+      "support_approx_95_low": 89.7,
+      "support_approx_95_high": 91.4,
+      "oppose_approx_95_low": 8.6,
+      "oppose_approx_95_high": 10.3
+    },
+    {
+      "party": "Other",
+      "status": "published",
+      "unweighted_base": 2371,
+      "support_pct": 84.2,
+      "oppose_pct": 15.8,
+      "support_approx_95_low": 81.4,
+      "support_approx_95_high": 86.6,
+      "oppose_approx_95_low": 13.4,
+      "oppose_approx_95_high": 18.6
+    },
+    {
+      "party": "Not sure",
+      "status": "published",
+      "unweighted_base": 2442,
+      "support_pct": 89.4,
+      "oppose_pct": 10.6,
+      "support_approx_95_low": 87.1,
+      "support_approx_95_high": 91.4,
+      "oppose_approx_95_low": 8.6,
+      "oppose_approx_95_high": 12.9
+    }
+  ]
+}
