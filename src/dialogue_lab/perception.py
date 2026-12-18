@@ -1,0 +1,76 @@
+"""Check whether two public aggregate moments can be compared as-is."""
+
+from dataclasses import dataclass
+from decimal import Decimal
+from typing import Literal
+
+Moment = Literal["mean", "standard_deviation"]
+
+
+@dataclass(frozen=True)
+class ComparisonKey:
+    release: str
+    study: str
+    issue: str
+    observer_party: str
+    target_party: str
+
+
+@dataclass(frozen=True)
+class ResponseScale:
+    # A source-specific wording revision ID, not a generic topic label.
+    wording_id: str
+    points: tuple[int, ...]
+    low_anchor: str
+    high_anchor: str
+
+    def __post_init__(self) -> None:
+        if not all(
+            value.strip()
+            for value in (self.wording_id, self.low_anchor, self.high_anchor)
+        ):
+            raise ValueError("Scale wording and both anchors must be documented.")
+        if len(self.points) < 2 or any(
+            a >= b for a, b in zip(self.points, self.points[1:])
+        ):
+            raise ValueError("Scale points must be distinct and in ascending order.")
+
+
+@dataclass(frozen=True)
+class Aggregate:
+    key: ComparisonKey
+    scale: ResponseScale
+    moment: Moment
+    value: Decimal
+
+
+def checked_values(
+    perceived: Aggregate, benchmark: Aggregate
+) -> tuple[Decimal, Decimal]:
+    """Return perceived and reported values in that order, or fail before use.
+
+    The benchmark carries the key of the comparison it was selected for. Its
+    value describes the target party's reports, never the observers' reports.
+    Scale harmonization and transformations require a separate methods review.
+    """
+    if perceived.key != benchmark.key:
+        raise ValueError(
+            "Comparison keys differ; verify the sample, issue and parties."
+        )
+    if perceived.scale != benchmark.scale:
+        raise ValueError("Response scales differ; a direct comparison is not valid.")
+    if perceived.moment != benchmark.moment:
+        raise ValueError(
+            "Compare average position to average position or spread to spread."
+        )
+
+    points = perceived.scale.points
+    lower, upper = Decimal(points[0]), Decimal(points[-1])
+    if perceived.moment == "standard_deviation":
+        # Use the full span as a conservative cap without assuming a sample base
+        # or a population-vs-sample SD convention.
+        lower, upper = Decimal(0), upper - lower
+    values = (perceived.value, benchmark.value)
+    if any(not value.is_finite() or not lower <= value <= upper for value in values):
+        raise ValueError("Aggregate values must be finite and within scale bounds.")
+    return values

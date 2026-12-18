@@ -29,3 +29,9 @@
 - **Built or learned:** Matched the source's public means and spread tables for one historical question and both cross-party guessing directions, without reading respondent records.
 - **Product takeaway:** A guess about a group's average can be close even when the guess makes the group look more uniform than the survey answers show.
 - **How I'd apply this at work:** Test whether showing the spread helps readers describe a group without treating its average as a description of every member.
+
+## 2026-12-18 · Check the scale before comparing guesses
+
+- **Built or learned:** Added a comparison check that rejects changed question wording, ranges, bins and reversed endpoints before the values reach a calculator or chart.
+- **Product takeaway:** Even identical-looking axes can put two numbers side by side that do not mean the same thing.
+- **How I'd apply this at work:** Treat comparability as a requirement for the feedback screen. If a source changes its question or response choices, show the examples separately until the method is reviewed.
