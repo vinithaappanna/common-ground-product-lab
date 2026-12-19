@@ -11,6 +11,17 @@
 | Democrats | Republicans | 6.82 | 7.34 | 1.24 | 2.59 |
 | Republicans | Democrats | 3.72 | 3.73 | 1.13 | 2.68 |
 
+### Which way did the guesses differ?
+
+The **signed gap** is the perceived value minus the self-reported benchmark, in scale points. A negative average-position gap puts the guess lower on this item's 0–10 scale. A negative spread gap means the guess is narrower than the self-reported spread. Positive values mean higher or wider, respectively; zero means the two values match at the precision available.
+
+| Who guessed | Whose attitudes they guessed | Average-position gap | Spread gap (SD) |
+|---|---|---:|---:|
+| Democrats | Republicans | -0.52 | -1.35 |
+| Republicans | Democrats | -0.01 | -1.55 |
+
+For example, the first spread gap is 1.24 − 2.59 = −1.35. Both directions show narrower perceived spread. These gaps are differences of the rounded public table entries, not estimates from individual responses. A negative sign is not a bad score, and a near-zero aggregate gap does not mean that individuals guessed correctly.
+
 **Item and scale.** This is the `Gun Control` item in Study 1 of Dias, Lelkes and Pearl, not the separate background-check question in the lab's CES report. The 11-point scale ran from 0 (the Second Amendment should be repealed or does not apply to citizens, and guns should be outlawed) to 10 (it protects the right to arms and guns should not be regulated). See the [study appendix][appendix] for the full wording.
 
 **Who answered.** Study 1 recruited 2,069 respondents between June 27 and July 8, 2022, from a U.S. online panel quota-matched on age, gender, education, Census region and race. The study's party groups include leaners; people who leaned toward neither party were excluded. The total is for the entire study, not the base for either row. Respondents were assigned one of three issues.

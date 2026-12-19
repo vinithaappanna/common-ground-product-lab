@@ -8,8 +8,10 @@ import pytest
 from dialogue_lab.perception import (
     Aggregate,
     ComparisonKey,
+    Moment,
     ResponseScale,
     checked_values,
+    signed_error,
 )
 
 KEY = ComparisonKey("10.7910/DVN/RX37FT V3.0", "Study 1", "Gun Control", "D", "R")
@@ -66,3 +68,41 @@ def test_rejects_mean_vs_spread() -> None:
 def test_rejects_invalid_values_without_echoing_them(value: Decimal) -> None:
     with pytest.raises(ValueError, match="finite and within scale bounds"):
         checked_values(PERCEIVED, replace(BENCHMARK, value=value))
+
+
+@pytest.mark.parametrize(
+    "observer,target,moment,perceived,reported,expected",
+    [
+        ("D", "R", "mean", "6.82", "7.34", "-0.52"),
+        ("R", "D", "mean", "3.72", "3.73", "-0.01"),
+        ("D", "R", "standard_deviation", "1.24", "2.59", "-1.35"),
+        ("R", "D", "standard_deviation", "1.13", "2.68", "-1.55"),
+    ],
+)
+def test_signed_error_from_public_study_1_aggregates(
+    observer: str,
+    target: str,
+    moment: Moment,
+    perceived: str,
+    reported: str,
+    expected: str,
+) -> None:
+    # Dataverse V3.0 tables 10338416 (mean) and 10338412 (spread).
+    key = replace(KEY, observer_party=observer, target_party=target)
+    guess = Aggregate(key, SCALE, moment, Decimal(perceived))
+    benchmark = Aggregate(key, SCALE, moment, Decimal(reported))
+    assert signed_error(guess, benchmark) == Decimal(expected)
+
+
+def test_signed_error_preserves_positive_and_zero_differences() -> None:
+    # Test-only scenarios, not additional study results.
+    assert signed_error(replace(PERCEIVED, value=Decimal("8")), BENCHMARK) > 0
+    assert signed_error(replace(PERCEIVED, value=BENCHMARK.value), BENCHMARK) == 0
+
+
+def test_signed_error_cannot_bypass_scale_check() -> None:
+    reversed_scale = replace(
+        SCALE, low_anchor=SCALE.high_anchor, high_anchor=SCALE.low_anchor
+    )
+    with pytest.raises(ValueError, match="Response scales differ"):
+        signed_error(PERCEIVED, replace(BENCHMARK, scale=reversed_scale))

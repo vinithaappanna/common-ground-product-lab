@@ -35,3 +35,9 @@
 - **Built or learned:** Added a comparison check that rejects changed question wording, ranges, bins and reversed endpoints before the values reach a calculator or chart.
 - **Product takeaway:** Even identical-looking axes can put two numbers side by side that do not mean the same thing.
 - **How I'd apply this at work:** Treat comparability as a requirement for the feedback screen. If a source changes its question or response choices, show the examples separately until the method is reviewed.
+
+## 2026-12-19 · Label which way the guess differed
+
+- **Built or learned:** Added signed gaps for average position and spread in both Study 1 guessing directions. The code checks the input pair before subtracting and the report shows each benchmark.
+- **Product takeaway:** A minus sign has no useful meaning without an axis and a benchmark. Here it can mean a lower guessed position or a narrower guessed spread, depending on the measure.
+- **How I'd apply this at work:** Label the feedback in words and keep position and spread separate. Avoid a single accuracy badge that hides the direction of the difference.

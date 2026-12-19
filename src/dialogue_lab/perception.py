@@ -74,3 +74,15 @@ def checked_values(
     if any(not value.is_finite() or not lower <= value <= upper for value in values):
         raise ValueError("Aggregate values must be finite and within scale bounds.")
     return values
+
+
+def signed_error(perceived: Aggregate, benchmark: Aggregate) -> Decimal:
+    """Subtract the reported benchmark from the perceived value after validation.
+
+    For mean position, the sign indicates direction on the response scale. For
+    spread, it indicates a wider (positive) or narrower (negative) estimate.
+    The result is a difference between aggregate moments, not an individual
+    error or a test of statistical significance.
+    """
+    guessed, reported = checked_values(perceived, benchmark)
+    return guessed - reported
