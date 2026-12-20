@@ -10,6 +10,7 @@ from dialogue_lab.perception import (
     ComparisonKey,
     Moment,
     ResponseScale,
+    absolute_error,
     checked_values,
     signed_error,
 )
@@ -106,3 +107,27 @@ def test_signed_error_cannot_bypass_scale_check() -> None:
     )
     with pytest.raises(ValueError, match="Response scales differ"):
         signed_error(PERCEIVED, replace(BENCHMARK, scale=reversed_scale))
+
+
+def test_absolute_error_from_public_study_1_mean() -> None:
+    assert absolute_error(PERCEIVED, BENCHMARK) == Decimal("0.52")
+
+
+def test_absolute_error_does_not_cancel_opposite_directions() -> None:
+    # Deliberately symmetric test fixtures, not additional study results.
+    benchmark = replace(BENCHMARK, value=Decimal("5"))
+    below = replace(PERCEIVED, value=Decimal("4"))
+    above = replace(PERCEIVED, value=Decimal("6"))
+    assert (
+        abs((signed_error(below, benchmark) + signed_error(above, benchmark)) / 2) == 0
+    )
+    assert (
+        absolute_error(below, benchmark) + absolute_error(above, benchmark)
+    ) / 2 == 1
+    assert absolute_error(replace(PERCEIVED, value=benchmark.value), benchmark) == 0
+
+
+def test_absolute_error_still_rejects_mismatched_scales() -> None:
+    other_scale = replace(SCALE, points=(0, 2, 4, 6, 8, 10))
+    with pytest.raises(ValueError, match="Response scales differ"):
+        absolute_error(PERCEIVED, replace(BENCHMARK, scale=other_scale))

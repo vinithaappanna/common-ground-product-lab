@@ -2,7 +2,7 @@
 
 Ordered as a learning path, not a promise to ship every idea. Start at the top of each unblocked topic. Pick one task at a time (roughly 30 minutes to three hours), do its check, then write one dated line in the learning log. In the lab, use existing aggregates, explicitly labeled scenario assumptions, or test-only fixtures. Never add mock findings to reports or use personal data.
 
-Perception-gaps progress: the [Study 1 evidence note](../reports/perception-gaps.md) covers 19–21. The [scale check](../src/dialogue_lab/perception.py) and [tests](../tests/test_perception.py) cover 22. The evidence note now also shows the checked signed gaps (23). Next, compute an absolute gap and describe what direction it leaves out (24).
+Perception-gaps progress: the [Study 1 evidence note](../reports/perception-gaps.md) covers 19–21. The [scale check](../src/dialogue_lab/perception.py) and [tests](../tests/test_perception.py) cover 22. The evidence note now also shows the checked signed gaps (23). It also explains the absolute gap and why opposite errors can cancel (24). Next, test distribution overlap on a common response scale (25), using test-only examples unless approved aggregate bin shares are available.
 
 | ID | Task | Done when |
 |---:|---|---|

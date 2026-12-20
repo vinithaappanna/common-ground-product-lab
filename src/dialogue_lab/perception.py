@@ -86,3 +86,12 @@ def signed_error(perceived: Aggregate, benchmark: Aggregate) -> Decimal:
     """
     guessed, reported = checked_values(perceived, benchmark)
     return guessed - reported
+
+
+def absolute_error(perceived: Aggregate, benchmark: Aggregate) -> Decimal:
+    """Return the size of a checked aggregate gap, without its direction.
+
+    This is not the mean absolute error of individual respondents. Computing
+    that would require information not present in the public moments tables.
+    """
+    return abs(signed_error(perceived, benchmark))

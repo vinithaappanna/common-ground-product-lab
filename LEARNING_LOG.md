@@ -41,3 +41,9 @@
 - **Built or learned:** Added signed gaps for average position and spread in both Study 1 guessing directions. The code checks the input pair before subtracting and the report shows each benchmark.
 - **Product takeaway:** A minus sign has no useful meaning without an axis and a benchmark. Here it can mean a lower guessed position or a narrower guessed spread, depending on the measure.
 - **How I'd apply this at work:** Label the feedback in words and keep position and spread separate. Avoid a single accuracy badge that hides the direction of the difference.
+
+## 2026-12-20 · Separate size from direction
+
+- **Built or learned:** Added a checked absolute gap and a test showing that opposite signed gaps can average to zero. The report works through one comparison from the public tables.
+- **Product takeaway:** A near-zero average signed gap can hide errors in both directions. An absolute gap answers how far off a comparison was, but not which way.
+- **How I'd apply this at work:** Put the size and direction next to the benchmark in feedback, and don't present a gap between group averages as a score for individual participants.

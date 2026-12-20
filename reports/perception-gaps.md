@@ -22,6 +22,12 @@ The **signed gap** is the perceived value minus the self-reported benchmark, in 
 
 For example, the first spread gap is 1.24 − 2.59 = −1.35. Both directions show narrower perceived spread. These gaps are differences of the rounded public table entries, not estimates from individual responses. A negative sign is not a bad score, and a near-zero aggregate gap does not mean that individuals guessed correctly.
 
+### How far off were the guesses?
+
+An **absolute gap** is the distance between a guess and its benchmark, regardless of direction. For the first row, the average-position gap is **0.52 scale points** in absolute terms, while the spread gap is **1.35 scale points**. The signed values above tell us what the absolute values leave out: the guessed position was lower on this scale and the guessed spread was narrower.
+
+If one signed gap is positive and another equally negative, their average is zero even though neither guess matched its benchmark. Taking the absolute value *after* averaging doesn't solve that. This report keeps guesses separate by party direction and measure. An absolute gap between published aggregates is not the mean absolute error of the people who answered the survey; the public table doesn't let us compute that.
+
 **Item and scale.** This is the `Gun Control` item in Study 1 of Dias, Lelkes and Pearl, not the separate background-check question in the lab's CES report. The 11-point scale ran from 0 (the Second Amendment should be repealed or does not apply to citizens, and guns should be outlawed) to 10 (it protects the right to arms and guns should not be regulated). See the [study appendix][appendix] for the full wording.
 
 **Who answered.** Study 1 recruited 2,069 respondents between June 27 and July 8, 2022, from a U.S. online panel quota-matched on age, gender, education, Census region and race. The study's party groups include leaners; people who leaned toward neither party were excluded. The total is for the entire study, not the base for either row. Respondents were assigned one of three issues.
