@@ -47,3 +47,9 @@
 - **Built or learned:** Added a checked absolute gap and a test showing that opposite signed gaps can average to zero. The report works through one comparison from the public tables.
 - **Product takeaway:** A near-zero average signed gap can hide errors in both directions. An absolute gap answers how far off a comparison was, but not which way.
 - **How I'd apply this at work:** Put the size and direction next to the benchmark in feedback, and don't present a gap between group averages as a score for individual participants.
+
+## 2026-12-21 · Know when an overlap score is possible
+
+- **Built or learned:** Added an overlap calculation with tests for identical, disjoint and partly shared distributions on the same response scale.
+- **Product takeaway:** Averages and spread do not show which answer choices people shared. An overlap score needs usable data for every bin, and it treats near misses and distant misses alike.
+- **How I'd apply this at work:** Leave the overlap score out when the source only supports position and spread. Make that limit visible so readers know what the comparison can answer.

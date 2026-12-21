@@ -42,6 +42,10 @@ If one signed gap is positive and another equally negative, their average is zer
 
 **Reuse rule.** Before passing a pair to a future calculator or chart, use the [scale check](../src/dialogue_lab/perception.py). The two inputs must match on the study, issue and party comparison, the source-specific wording ID, the exact response points and the direction of both endpoints. Equal endpoints alone do not make a 6-point and an 11-point scale comparable. This checks declared metadata; it does not independently verify a source's question wording.
 
+### When can we measure distribution overlap?
+
+[The overlap calculation](../src/dialogue_lab/perception.py) adds the smaller of the two shares at each matching response point. The result can range from no shared mass to identical shares. A poor match one point away counts the same as a poor match several points away; the method scores exact bins, not distance. It requires two complete, comparable distributions and never fills missing or suppressed bins with zeros. The two public tables used for this report give summary measures, not bin counts, so we report no overlap score. Only hand-checkable test fixtures exercise the calculation.
+
 **Limits.** These are rounded, descriptive aggregates for one historical item. The two source tables do not supply the row-specific bases or uncertainty for these comparisons, so this report does not give confidence intervals, test significance, rank the parties by accuracy or claim the nearly equal averages establish agreement. Aggregate guesses can look close even when individuals make very different guesses. Neither an average nor a standard deviation recovers the full shape of a distribution or how much the two parties' views overlap. Self-reports do not measure behavior or current opinion.
 
 **Design decision to test.** In a small usability test, compare an average-only screen with one that also shows the within-party spread when a suitable source supports it. Ask people to explain what each view tells them and what it does not. Use the same scale, wording and treatment for both parties. This study does not tell us whether either screen improves dialogue.

@@ -1,7 +1,8 @@
-"""Check whether two public aggregate moments can be compared as-is."""
+"""Check whether two public aggregates can be compared as-is."""
 
 from dataclasses import dataclass
 from decimal import Decimal
+from fractions import Fraction
 from typing import Literal
 
 Moment = Literal["mean", "standard_deviation"]
@@ -95,3 +96,44 @@ def absolute_error(perceived: Aggregate, benchmark: Aggregate) -> Decimal:
     that would require information not present in the public moments tables.
     """
     return abs(signed_error(perceived, benchmark))
+
+
+@dataclass(frozen=True)
+class BinnedAggregate:
+    key: ComparisonKey
+    scale: ResponseScale
+    counts: tuple[int, ...]
+
+    def __post_init__(self) -> None:
+        if len(self.counts) != len(self.scale.points):
+            raise ValueError("Supply one count for every scale point, in order.")
+        if any(type(count) is not int or count < 0 for count in self.counts):
+            raise ValueError("Bin counts must be nonnegative integers.")
+        if not sum(self.counts):
+            raise ValueError("The distribution must have a positive total.")
+
+
+def distribution_overlap(
+    perceived: BinnedAggregate, benchmark: BinnedAggregate
+) -> Fraction:
+    """Sum shared probability mass on an identical, discrete response scale.
+
+    Normalize each distribution separately. Zero is no shared mass, one is
+    identical shares in every bin. Supply approved complete aggregates only;
+    never substitute zero for missing or suppressed bins. This measure does
+    not use distances between bins or compare the two parties to each other.
+    """
+    if perceived.key != benchmark.key:
+        raise ValueError(
+            "Comparison keys differ; verify the sample, issue and parties."
+        )
+    if perceived.scale != benchmark.scale:
+        raise ValueError("Response scales differ; a direct comparison is not valid.")
+    p_total, b_total = sum(perceived.counts), sum(benchmark.counts)
+    return sum(
+        (
+            min(Fraction(p, p_total), Fraction(b, b_total))
+            for p, b in zip(perceived.counts, benchmark.counts, strict=True)
+        ),
+        Fraction(0),
+    )

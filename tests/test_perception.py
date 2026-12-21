@@ -2,16 +2,19 @@
 
 from dataclasses import replace
 from decimal import Decimal
+from fractions import Fraction
 
 import pytest
 
 from dialogue_lab.perception import (
     Aggregate,
+    BinnedAggregate,
     ComparisonKey,
     Moment,
     ResponseScale,
     absolute_error,
     checked_values,
+    distribution_overlap,
     signed_error,
 )
 
@@ -131,3 +134,39 @@ def test_absolute_error_still_rejects_mismatched_scales() -> None:
     other_scale = replace(SCALE, points=(0, 2, 4, 6, 8, 10))
     with pytest.raises(ValueError, match="Response scales differ"):
         absolute_error(PERCEIVED, replace(BENCHMARK, scale=other_scale))
+
+
+# Bins and counts below are hand-checkable test fixtures, not survey findings.
+TEST_SCALE = ResponseScale("fixture-only", (0, 1, 2), "Low", "High")
+TEST_BINS = BinnedAggregate(KEY, TEST_SCALE, (2, 2, 0))
+
+
+@pytest.mark.parametrize(
+    "counts,expected",
+    [
+        ((4, 4, 0), Fraction(1)),
+        ((0, 0, 8), Fraction(0)),
+        ((2, 4, 2), Fraction(3, 4)),
+    ],
+    ids=["same-proportions-different-totals", "disjoint", "partly-shared"],
+)
+def test_distribution_overlap(counts: tuple[int, ...], expected: Fraction) -> None:
+    benchmark = replace(TEST_BINS, counts=counts)
+    assert distribution_overlap(TEST_BINS, benchmark) == expected
+    assert distribution_overlap(benchmark, TEST_BINS) == expected
+
+
+@pytest.mark.parametrize("counts", [(1, 1), (2, -1, 0), (0, 0, 0), (True, 2, 0)])
+def test_rejects_invalid_or_incomplete_bins(counts: tuple[int, ...]) -> None:
+    with pytest.raises(ValueError):
+        replace(TEST_BINS, counts=counts)
+
+
+def test_never_compares_bins_on_reversed_scales_or_different_samples() -> None:
+    reversed_scale = replace(TEST_SCALE, low_anchor="High", high_anchor="Low")
+    with pytest.raises(ValueError, match="Response scales differ"):
+        distribution_overlap(TEST_BINS, replace(TEST_BINS, scale=reversed_scale))
+    with pytest.raises(ValueError, match="Comparison keys differ"):
+        distribution_overlap(
+            TEST_BINS, replace(TEST_BINS, key=replace(KEY, study="Study 2"))
+        )
