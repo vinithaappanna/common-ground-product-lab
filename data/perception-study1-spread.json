@@ -1,0 +1,18 @@
+{
+  "release": "10.7910/DVN/RX37FT V3.0",
+  "license": "CC0-1.0",
+  "study": "Study 1",
+  "issue": "Gun Control",
+  "measure": "standard_deviation",
+  "source_file_id": 10338412,
+  "scale": {
+    "wording_id": "RX37FT-study1-gun-control",
+    "points": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+    "low_anchor": "Repeal 2nd amendment",
+    "high_anchor": "No restrictions on ownership of firearms"
+  },
+  "comparisons": [
+    {"observer": "Democrats", "target": "Republicans", "estimated": "1.24", "self_reported": "2.59"},
+    {"observer": "Republicans", "target": "Democrats", "estimated": "1.13", "self_reported": "2.68"}
+  ]
+}

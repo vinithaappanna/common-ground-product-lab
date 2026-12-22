@@ -53,3 +53,9 @@
 - **Built or learned:** Added an overlap calculation with tests for identical, disjoint and partly shared distributions on the same response scale.
 - **Product takeaway:** Averages and spread do not show which answer choices people shared. An overlap score needs usable data for every bin, and it treats near misses and distant misses alike.
 - **How I'd apply this at work:** Leave the overlap score out when the source only supports position and spread. Make that limit visible so readers know what the comparison can answer.
+
+## 2026-12-22 · Put the guess next to the answer it guesses
+
+- **Built or learned:** Drew estimated and self-reported spread for both guessing directions on one axis, with tests that every bar uses the same scale and matches the report table.
+- **Product takeaway:** A comparison chart needs to say who guessed and whose answers set the benchmark on the bars themselves. Without that, "Republicans" could mean the guessers or the people guessed about.
+- **How I'd apply this at work:** Before testing whether a feedback screen changes anything, ask a few readers to say who each bar is about. Fix the labels if they can't.

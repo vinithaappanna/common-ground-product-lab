@@ -11,6 +11,12 @@
 | Democrats | Republicans | 6.82 | 7.34 | 1.24 | 2.59 |
 | Republicans | Democrats | 3.72 | 3.73 | 1.13 | 2.68 |
 
+### Estimated and reported spread, side by side
+
+![Bar chart of spread in scale points on one shared axis. Democrats estimated the spread among Republicans at 1.24, while Republicans' own answers had a spread of 2.59. Republicans estimated the spread among Democrats at 1.13, while Democrats' own answers had a spread of 2.68.](perception-spread.svg)
+
+In both directions the estimated spread is narrower than the self-reported one. Both use the same 0 to 3 axis of standard deviation, which is not the 0 to 10 answer scale. The bars do not show which answers people chose. The [values](../data/perception-study1-spread.json) come from the table above, and `PYTHONPATH=src python -m dialogue_lab.spread_chart` redraws the [chart](perception-spread.svg).
+
 ### Which way did the guesses differ?
 
 The **signed gap** is the perceived value minus the self-reported benchmark, in scale points. A negative average-position gap puts the guess lower on this item's 0–10 scale. A negative spread gap means the guess is narrower than the self-reported spread. Positive values mean higher or wider, respectively; zero means the two values match at the precision available.
