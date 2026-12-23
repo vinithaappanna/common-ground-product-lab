@@ -56,6 +56,28 @@ If one signed gap is positive and another equally negative, their average is zer
 
 **Design decision to test.** In a small usability test, compare an average-only screen with one that also shows the within-party spread when a suitable source supports it. Ask people to explain what each view tells them and what it does not. Use the same scale, wording and treatment for both parties. This study does not tell us whether either screen improves dialogue.
 
+## Two questions a product could ask
+
+A guess about the average and a guess about variety answer different questions. A screen should say which one it is giving feedback on. The wording below is a draft for testing, not the study's survey wording, and has not been tried with readers.
+
+### 1. Where does the other party stand, on average?
+
+- **Draft prompt:** "Where do you think the average answer among the other party falls on this 0 to 10 scale?"
+- **What feedback could say:** how far the guess was from the group's average answer, and in which direction.
+- **Product interpretation:** this is about a belief about position. It could help someone check an assumption about where the group sits.
+- **What it can't tell us:** whether most members answer near that average. Very different sets of answers can share one average.
+
+### 2. How much do people in the other party differ from each other?
+
+- **Draft prompt:** "Do you think people in the other party mostly give similar answers, or answers spread across the scale?"
+- **What feedback could say:** how the spread of the group's own answers compared with the reader's expectation.
+- **Product interpretation:** this is about a belief about variety. It could remind someone that one member may not answer like the group average.
+- **What it can't tell us:** which answers people chose, how many sit near either end, or how any particular person answers.
+
+In the Study 1 row where Republicans guessed about Democrats, the average-position gap was -0.01 scale points and the spread gap was -1.55. Feedback on the first question alone would show an aggregate guess very close to the benchmark and leave out the difference in spread. That is one item and a comparison of group summaries, so it says nothing about any one reader.
+
+A free-choice prompt like the second one does not produce a standard deviation. Before a product scores it, it needs a defined answer format and a matching benchmark. Until then, show the group's variety as information, without marking the reader right or wrong.
+
 **Study:** Dias, Lelkes and Pearl, [*American partisans vastly under-estimate the diversity of other partisans' policy attitudes*][article], Figure 4 and online appendix.
 
 [article]: https://www.cambridge.org/core/journals/political-science-research-and-methods/article/american-partisans-vastly-underestimate-the-diversity-of-other-partisans-policy-attitudes/CD71B9D75D10CFA0A9A07501E1CCD81A

@@ -59,3 +59,9 @@
 - **Built or learned:** Drew estimated and self-reported spread for both guessing directions on one axis, with tests that every bar uses the same scale and matches the report table.
 - **Product takeaway:** A comparison chart needs to say who guessed and whose answers set the benchmark on the bars themselves. Without that, "Republicans" could mean the guessers or the people guessed about.
 - **How I'd apply this at work:** Before testing whether a feedback screen changes anything, ask a few readers to say who each bar is about. Fix the labels if they can't.
+
+## 2026-12-23 · Ask one question at a time
+
+- **Built or learned:** Wrote separate draft prompts and product readings for guessing a party's average answer and guessing how much its members differ.
+- **Product takeaway:** "Perception accuracy" is too broad for one metric. Position and variety need their own prompts, benchmarks and feedback.
+- **How I'd apply this at work:** When someone proposes an accuracy measure, ask which belief it measures and what answer it is checked against. Try each prompt with a few readers before scoring either.
