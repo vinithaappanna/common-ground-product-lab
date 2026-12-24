@@ -65,3 +65,9 @@
 - **Built or learned:** Wrote separate draft prompts and product readings for guessing a party's average answer and guessing how much its members differ.
 - **Product takeaway:** "Perception accuracy" is too broad for one metric. Position and variety need their own prompts, benchmarks and feedback.
 - **How I'd apply this at work:** When someone proposes an accuracy measure, ask which belief it measures and what answer it is checked against. Try each prompt with a few readers before scoring either.
+
+## 2026-12-24 · A large total is not one large sample
+
+- **Built or learned:** Audited the five studies' recruitment, formats and field dates, and recorded why the lab does not pool their numbers.
+- **Product takeaway:** 9,405 participants sounds like one strong base, but they answered in different formats, from different recruitment sources, in different months.
+- **How I'd apply this at work:** Before adding up results from several cohorts or pilots, list what differed between them. If the question or format changed, report them side by side.

@@ -78,6 +78,8 @@ In the Study 1 row where Republicans guessed about Democrats, the average-positi
 
 A free-choice prompt like the second one does not produce a standard deviation. Before a product scores it, it needs a defined answer format and a matching benchmark. Until then, show the group's variety as information, without marking the reader right or wrong.
 
+The article describes four more studies. The [study audit](perception-study-audit.md) explains why their numbers are not combined with these.
+
 **Study:** Dias, Lelkes and Pearl, [*American partisans vastly under-estimate the diversity of other partisans' policy attitudes*][article], Figure 4 and online appendix.
 
 [article]: https://www.cambridge.org/core/journals/political-science-research-and-methods/article/american-partisans-vastly-underestimate-the-diversity-of-other-partisans-policy-attitudes/CD71B9D75D10CFA0A9A07501E1CCD81A
