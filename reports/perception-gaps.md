@@ -13,7 +13,7 @@
 
 ### Estimated and reported spread, side by side
 
-![Bar chart of spread in scale points on one shared axis. Democrats estimated the spread among Republicans at 1.24, while Republicans' own answers had a spread of 2.59. Republicans estimated the spread among Democrats at 1.13, while Democrats' own answers had a spread of 2.68.](perception-spread.svg)
+![Bar chart for one 2022 gun control item answered on a 0 to 10 scale. Spread is the standard deviation in scale points, shown on a 0 to 3 axis. Democrats guessed how spread out the views of Republicans were: 1.24. The spread measured from the answers of Republicans was 2.59. Republicans guessed how spread out the views of Democrats were: 1.13. The spread measured from the answers of Democrats was 2.68. These are group summaries, not answer distributions or overlap.](perception-spread.svg)
 
 In both directions the estimated spread is narrower than the self-reported one. Both use the same 0 to 3 axis of standard deviation, which is not the 0 to 10 answer scale. The bars do not show which answers people chose. The [values](../data/perception-study1-spread.json) come from the table above, and `PYTHONPATH=src python -m dialogue_lab.spread_chart` redraws the [chart](perception-spread.svg).
 

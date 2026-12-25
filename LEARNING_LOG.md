@@ -71,3 +71,9 @@
 - **Built or learned:** Audited the five studies' recruitment, formats and field dates, and recorded why the lab does not pool their numbers.
 - **Product takeaway:** 9,405 participants sounds like one strong base, but they answered in different formats, from different recruitment sources, in different months.
 - **How I'd apply this at work:** Before adding up results from several cohorts or pilots, list what differed between them. If the question or format changed, report them side by side.
+
+## 2026-12-25 · Write the chart for someone who can't see it
+
+- **Built or learned:** Rewrote the spread chart's alternate text to give the item, the measure, the axis, both guessing directions and the limit. Tests keep the report and the image file in step.
+- **Product takeaway:** "Republicans 2.59" is ambiguous without the picture. A full sentence has to say who guessed and whose answers were measured.
+- **How I'd apply this at work:** Review feedback screens by reading them aloud. If a listener can't tell which party a number is about, rewrite it before changing the design. Still to do: try this text with a screen reader.

@@ -7,7 +7,7 @@ from pathlib import Path
 
 import pytest
 
-from dialogue_lab.spread_chart import chart, rows
+from dialogue_lab.spread_chart import alt_text, chart, rows
 
 ROOT = Path(__file__).parents[1]
 SOURCE = ROOT / "data" / "perception-study1-spread.json"
@@ -34,6 +34,23 @@ def test_chart_values_match_the_report_table() -> None:
         assert row is not None
         cells = [cell.strip() for cell in row.group().strip("|").split("|")]
         assert cells[4:6] == [str(estimated), str(reported)]
+
+
+def test_alt_text_says_who_guessed_and_who_was_measured() -> None:
+    text = alt_text(rows(SOURCE))
+    for observer, target, estimated, reported in rows(SOURCE):
+        assert (
+            f"{observer} guessed how spread out the views of {target} were: "
+            f"{estimated}. The spread measured from the answers of {target} "
+            f"was {reported}."
+        ) in text
+
+
+def test_report_and_svg_carry_the_same_alt_text() -> None:
+    text = alt_text(rows(SOURCE))
+    report = (ROOT / "reports" / "perception-gaps.md").read_text("utf-8")
+    assert f"![{text}](perception-spread.svg)" in report
+    assert f'<desc id="description">{text}</desc>' in chart(SOURCE)
 
 
 def test_value_beyond_the_axis_is_rejected(tmp_path: Path) -> None:

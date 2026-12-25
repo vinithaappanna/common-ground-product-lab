@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" role="img" aria-labelledby="title description">
 <title id="title">Estimated and self-reported spread of views on one 2022 gun control item</title>
-<desc id="description">Standard deviation in scale points. Democrats estimated the spread among Republicans at 1.24; Republicans' own answers had a spread of 2.59. Republicans estimated the spread among Democrats at 1.13; Democrats' own answers had a spread of 2.68.</desc>
+<desc id="description">Bar chart for one 2022 gun control item answered on a 0 to 10 scale. Spread is the standard deviation in scale points, shown on a 0 to 3 axis. Democrats guessed how spread out the views of Republicans were: 1.24. The spread measured from the answers of Republicans was 2.59. Republicans guessed how spread out the views of Democrats were: 1.13. The spread measured from the answers of Democrats was 2.68. These are group summaries, not answer distributions or overlap.</desc>
 <rect width="760" height="520" rx="18" fill="#fbfcfd"/>
 <g font-family="system-ui,Arial,sans-serif" fill="#142b38">
 <text x="40" y="46" font-size="24" font-weight="700">How spread out were the other party's views?</text>

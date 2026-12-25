@@ -52,6 +52,24 @@ def _text(x: float, y: float, content: str, size: int = 14, extra: str = "") -> 
     return f'<text x="{x:g}" y="{y:g}" font-size="{size}"{extra}>{content}</text>'
 
 
+def alt_text(pairs: list[tuple[str, str, Decimal, Decimal]]) -> str:
+    """Describe the chart for someone who cannot see it.
+
+    Each sentence names who guessed and whose own answers were measured.
+    """
+    comparisons = " ".join(
+        f"{observer} guessed how spread out the views of {target} were: {estimated}. "
+        f"The spread measured from the answers of {target} was {reported}."
+        for observer, target, estimated, reported in pairs
+    )
+    return (
+        "Bar chart for one 2022 gun control item answered on a 0 to 10 scale. "
+        "Spread is the standard deviation in scale points, shown on a 0 to 3 axis. "
+        f"{comparisons} "
+        "These are group summaries, not answer distributions or overlap."
+    )
+
+
 def chart(source: Path) -> str:
     muted = ' fill="#466070"'
     bold = ' font-weight="700"'
@@ -62,14 +80,10 @@ def chart(source: Path) -> str:
         "2022 gun control item</title>",
     ]
     pairs = rows(source)
-    description = " ".join(
-        f"{observer} estimated the spread among {target} at {estimated}; "
-        f"{target}' own answers had a spread of {reported}."
-        for observer, target, estimated, reported in pairs
-    )
+    description = alt_text(pairs)
     parts.extend(
         (
-            f'<desc id="description">Standard deviation in scale points. {description}</desc>',
+            f'<desc id="description">{description}</desc>',
             '<rect width="760" height="520" rx="18" fill="#fbfcfd"/>',
             '<g font-family="system-ui,Arial,sans-serif" fill="#142b38">',
             _text(LEFT, 46, "How spread out were the other party's views?", 24, bold),
