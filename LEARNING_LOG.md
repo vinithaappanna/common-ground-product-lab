@@ -77,3 +77,9 @@
 - **Built or learned:** Rewrote the spread chart's alternate text to give the item, the measure, the axis, both guessing directions and the limit. Tests keep the report and the image file in step.
 - **Product takeaway:** "Republicans 2.59" is ambiguous without the picture. A full sentence has to say who guessed and whose answers were measured.
 - **How I'd apply this at work:** Review feedback screens by reading them aloud. If a listener can't tell which party a number is about, rewrite it before changing the design. Still to do: try this text with a screen reader.
+
+## 2026-12-26 · Let people say no
+
+- **Built or learned:** Drafted a three-screen perception check that can be skipped at every step, with matching cards for both parties and tests that keep them matched.
+- **Product takeaway:** Feedback about another group can feel like a test of the reader. A real exit, no score and identical wording reduce ways the screen could assign blame.
+- **How I'd apply this at work:** Before building, ask readers how they would leave and whether either group seemed blamed or praised. Treat a failed answer as a reason to rewrite.
