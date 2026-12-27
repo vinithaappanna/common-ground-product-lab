@@ -83,3 +83,9 @@
 - **Built or learned:** Drafted a three-screen perception check that can be skipped at every step, with matching cards for both parties and tests that keep them matched.
 - **Product takeaway:** Feedback about another group can feel like a test of the reader. A real exit, no score and identical wording reduce ways the screen could assign blame.
 - **How I'd apply this at work:** Before building, ask readers how they would leave and whether either group seemed blamed or praised. Treat a failed answer as a reason to rewrite.
+
+## 2026-12-27 · A license label is only the first check
+
+- **Built or learned:** Chose a candidate for politeness cues and reviewed it. The package label and the terms for its source text do not obviously agree, and the text can be traced to authors. No data was downloaded.
+- **Product takeaway:** A public, openly labeled dataset can still be unsuitable. Reuse rights and privacy are separate questions, and both need a yes.
+- **How I'd apply this at work:** Before using conversation data to build a coaching feature, ask who wrote it, on what terms and whether they could be found from the text.
