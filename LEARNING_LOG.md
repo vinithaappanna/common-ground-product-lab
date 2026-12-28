@@ -89,3 +89,9 @@
 - **Built or learned:** Chose a candidate for politeness cues and reviewed it. The package label and the terms for its source text do not obviously agree, and the text can be traced to authors. No data was downloaded.
 - **Product takeaway:** A public, openly labeled dataset can still be unsuitable. Reuse rights and privacy are separate questions, and both need a yes.
 - **How I'd apply this at work:** Before using conversation data to build a coaching feature, ask who wrote it, on what terms and whether they could be found from the text.
+
+## 2026-12-28 · Name what was measured
+
+- **Built or learned:** Separated a politeness rating, a personal attack label and the goal of constructive dialogue, with invented lines that show where they can disagree.
+- **Product takeaway:** A polite line can carry an accusation, and a blunt correction can help. A tone score alone would blur the two.
+- **How I'd apply this at work:** Ask what a feature actually detects and name it that. Check the larger goal with participants instead of inferring it from wording.
