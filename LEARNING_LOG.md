@@ -95,3 +95,9 @@
 - **Built or learned:** Separated a politeness rating, a personal attack label and the goal of constructive dialogue, with invented lines that show where they can disagree.
 - **Product takeaway:** A polite line can carry an accusation, and a blunt correction can help. A tone score alone would blur the two.
 - **How I'd apply this at work:** Ask what a feature actually detects and name it that. Check the larger goal with participants instead of inferring it from wording.
+
+## 2026-12-29 · A question mark is not curiosity
+
+- **Built or learned:** Drafted marking rules for questions and acknowledgments, with invented lines that a simple text match would get wrong.
+- **Product takeaway:** "Questions asked" is easy to count and easy to misread. A loaded question looks like an open one to a punctuation check.
+- **How I'd apply this at work:** Before putting a cue on a dashboard or in coaching feedback, have two people mark the same lines and look at where they disagree. Don't score participants on raw counts.
