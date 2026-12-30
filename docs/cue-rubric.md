@@ -1,6 +1,6 @@
 # Cue rubric: questions and acknowledgments
 
-**Status:** a draft for hand review and later code tests. It has not been applied to real conversations or checked between raters. Every example line was invented for this note.
+**Status:** a draft for hand review and later code tests. Simple code checks exist for part of it, tested only on invented strings. The rubric has not been applied to real conversations or checked between raters. Every example line was invented for this note.
 
 A cue is something visible in the wording of one turn. It does not show intent, curiosity, listening or how anyone felt. See [what each idea means](constructs.md).
 
@@ -35,6 +35,10 @@ A cue is something visible in the wording of one turn. It does not show intent, 
 **Likely false positives** for a phrase match on "I hear" or "you're saying": stock openers, sarcasm, negation ("I don't see your point") and distorted restatements.
 
 **Likely misses:** paraphrases that use none of the expected phrases.
+
+## Simple code checks
+
+[`cues.py`](../src/dialogue_lab/cues.py) checks only for a question mark outside links and for a short list of English restating phrases, skipping a phrase negated earlier in the same clause. It does not implement the rules above. The [tests](../tests/test_cues.py) use invented strings and keep examples of false positives and misses visible. Simple negation handling will still get some sentences wrong.
 
 ## Marking rules
 

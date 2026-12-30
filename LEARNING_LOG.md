@@ -101,3 +101,9 @@
 - **Built or learned:** Drafted marking rules for questions and acknowledgments, with invented lines that a simple text match would get wrong.
 - **Product takeaway:** "Questions asked" is easy to count and easy to misread. A loaded question looks like an open one to a punctuation check.
 - **How I'd apply this at work:** Before putting a cue on a dashboard or in coaching feedback, have two people mark the same lines and look at where they disagree. Don't score participants on raw counts.
+
+## 2026-12-30 · Keep the wrong answers in the tests
+
+- **Built or learned:** Wrote two text checks, for question marks and restating phrases, with tests for punctuation, negation, Unicode and cases they get wrong.
+- **Product takeaway:** A check can pass every test and still not measure the behavior we care about. "I hear you, but you're wrong" matches the phrase list.
+- **How I'd apply this at work:** Ask for a detector's known misses and false matches next to its test results, and name it after the text it finds.
