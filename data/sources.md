@@ -2,6 +2,8 @@
 
 Checked 2026-12-17 against the linked publishers. A catalog listing is not proof that every file can be reused. Only publish aggregate, disclosure-safe outputs.
 
+**Refresh status (2026-12-31): the scheduled data refresh is failing.** Every [scheduled run](https://github.com/vinithaappanna/common-ground-product-lab/actions/workflows/refresh.yml) from December 22 to 30 stopped at the source refresh step. The last successful run was December 21. The published CES table and chart are unchanged and have not been re-checked against the source since then. A test request from outside GitHub returned HTTP 429 (too many requests); we have not confirmed the cause inside the scheduled runs.
+
 | Source | Role and reuse status |
 |---|---|
 | [Cooperative Election Study 2024 Common Content](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FX11EP6) | First overlap study. Public file listing, CC0 1.0. Cite the exact version. No respondent records in the repository. |

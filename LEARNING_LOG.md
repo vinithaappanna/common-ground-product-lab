@@ -107,3 +107,9 @@
 - **Built or learned:** Wrote two text checks, for question marks and restating phrases, with tests for punctuation, negation, Unicode and cases they get wrong.
 - **Product takeaway:** A check can pass every test and still not measure the behavior we care about. "I hear you, but you're wrong" matches the phrase list.
 - **How I'd apply this at work:** Ask for a detector's known misses and false matches next to its test results, and name it after the text it finds.
+
+## 2026-12-31 · Decide what gets left out before looking
+
+- **Built or learned:** Wrote exclusion, transformation and release rules for a future conversation cohort. Also found that the scheduled data refresh had been failing since December 22 while the code checks passed.
+- **Product takeaway:** Cohort rules chosen after seeing results can steer the answer. And a passing code check does not show that a scheduled job ran.
+- **How I'd apply this at work:** Fix who is included before analysis. Give each scheduled job an owner who hears about failures.
