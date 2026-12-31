@@ -1,10 +1,10 @@
-name: Daily data refresh
+name: Weekly data refresh
 on:
   schedule:
-    - cron: '23 13 * * *'
+    - cron: '23 13 * * 1'
   workflow_dispatch:
 concurrency:
-  group: daily-data-refresh
+  group: weekly-data-refresh
   cancel-in-progress: false
 permissions:
   contents: read

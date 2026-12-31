@@ -2,7 +2,7 @@
 
 Checked 2026-12-17 against the linked publishers. A catalog listing is not proof that every file can be reused. Only publish aggregate, disclosure-safe outputs.
 
-**Refresh status (2026-12-31): the scheduled data refresh is failing.** Every [scheduled run](https://github.com/vinithaappanna/common-ground-product-lab/actions/workflows/refresh.yml) from December 22 to 30 stopped at the source refresh step. The last successful run was December 21. The published CES table and chart are unchanged and have not been re-checked against the source since then. A test request from outside GitHub returned HTTP 429 (too many requests); we have not confirmed the cause inside the scheduled runs.
+**Refresh status (2026-12-31): the scheduled data refresh is failing.** Every [scheduled run](https://github.com/vinithaappanna/common-ground-product-lab/actions/workflows/refresh.yml) from December 22 to 30 stopped at the source refresh step. The last successful run was December 21. The published CES table and chart are unchanged and have not been re-checked against the source since then. A test request from outside GitHub returned HTTP 429 (too many requests); we have not confirmed the cause inside the scheduled runs. On December 31 the schedule changed from daily to weekly (Mondays). That has not yet been shown to fix the failure.
 
 | Source | Role and reuse status |
 |---|---|
