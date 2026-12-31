@@ -113,3 +113,9 @@
 - **Built or learned:** Wrote exclusion, transformation and release rules for a future conversation cohort. Also found that the scheduled data refresh had been failing since December 22 while the code checks passed.
 - **Product takeaway:** Cohort rules chosen after seeing results can steer the answer. And a passing code check does not show that a scheduled job ran.
 - **How I'd apply this at work:** Fix who is included before analysis. Give each scheduled job an owner who hears about failures.
+
+## 2026-12-31 · Read the failing run's own log
+
+- **Built or learned:** Moved the data refresh from daily to weekly and tested it once. The run logs show HTTP 403 from the publisher, while an outside test had shown 429.
+- **Product takeaway:** An error seen from somewhere else is a clue, not the diagnosis. Running less often does not answer a refusal.
+- **How I'd apply this at work:** Read the failed job's own output before naming a cause or choosing a fix.

@@ -2,7 +2,9 @@
 
 Checked 2026-12-17 against the linked publishers. A catalog listing is not proof that every file can be reused. Only publish aggregate, disclosure-safe outputs.
 
-**Refresh status (2026-12-31): the scheduled data refresh is failing.** Every [scheduled run](https://github.com/vinithaappanna/common-ground-product-lab/actions/workflows/refresh.yml) from December 22 to 30 stopped at the source refresh step. The last successful run was December 21. The published CES table and chart are unchanged and have not been re-checked against the source since then. A test request from outside GitHub returned HTTP 429 (too many requests); we have not confirmed the cause inside the scheduled runs. On December 31 the schedule changed from daily to weekly (Mondays). That has not yet been shown to fix the failure.
+**Refresh status (2026-12-31): the data refresh is failing.** Every [scheduled run](https://github.com/vinithaappanna/common-ground-product-lab/actions/workflows/refresh.yml) from December 22 to 31 failed. The last successful run was December 21. Harvard Dataverse refused the CES file download with **HTTP 403** in the three runs whose logs we read: the scheduled runs of December 30 and 31, and a [manual test](https://github.com/vinithaappanna/common-ground-product-lab/actions/runs/53035167805) on December 31 after the schedule changed to weekly. The logs of the earlier failures were not read. A 403 does not say why access was refused. Test requests from outside GitHub had returned HTTP 429 (too many requests), which is not the error in those runs.
+
+The refresh now runs on Mondays instead of daily. That has not fixed the failure, and we do not expect the schedule alone to fix it. We will not disguise requests or route around the publisher's refusal. The published CES table and chart are unchanged and have not been re-checked against the source since December 21.
 
 | Source | Role and reuse status |
 |---|---|
