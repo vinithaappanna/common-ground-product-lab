@@ -119,3 +119,9 @@
 - **Built or learned:** Moved the data refresh from daily to weekly and tested it once. The run logs show HTTP 403 from the publisher, while an outside test had shown 429.
 - **Product takeaway:** An error seen from somewhere else is a clue, not the diagnosis. Running less often does not answer a refusal.
 - **How I'd apply this at work:** Read the failed job's own output before naming a cause or choosing a fix.
+
+## 2027-01-01 · A forecast must not see the ending
+
+- **Built or learned:** Added checks that keep later turns and attack labels out of an early-turn view and keep paired conversations on one side of an evaluation split.
+- **Product takeaway:** A warning tool can look accurate in testing if it saw clues that would not exist when the warning is needed.
+- **How I'd apply this at work:** Ask what the model could see at the moment it would act, and whether related examples sat on both sides of the test.

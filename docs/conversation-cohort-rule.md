@@ -41,6 +41,10 @@ Removing names does not make conversation text anonymous. The transformed record
 - Group only coarsely, for example by source and year. Do not group by person or by a small community.
 - Do not combine sources into one cohort.
 
+## Early-turn evaluation
+
+[`early_turns.py`](../src/dialogue_lab/early_turns.py) gives a model only the text of the first turns. A conversation is left out if an attack already appears in those turns or nothing follows them. Paired conversations must fall on the same side of a split. The [tests](../tests/test_early_turns.py) use invented fixtures. They do not catch leaks inside the text itself, such as a quoted later reply or a moderator's note added afterward, or the same speaker appearing on both sides.
+
 ## What may leave
 
 Counts and shares for groups of at least 30 conversations, with no text. Withhold smaller groups, and any total that would reveal a withheld group. The threshold of 30 matches the lab's current table rule. It is a project choice, not a guarantee that no one can be identified.
